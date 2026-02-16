@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DoorDash Rewards</title>
+<title>Crumbl Rewards</title>
 
 <style>
 * { box-sizing: border-box; }
@@ -23,7 +23,7 @@ body {
 
 /* IMAGE */
 .logo {
-  width: 100px; /* keep logo reasonable size */
+  width: 95px;
   margin: 15px auto 10px;
   display: block;
 }
@@ -49,6 +49,30 @@ h1 {
   font-weight: 800;
 }
 
+/* FAQ */
+.faq {
+  margin-top: 20px;
+}
+
+.faq h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.faq-item {
+  border: 1px solid #e1e1e1;
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.faq-item strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
 /* MOBILE CTA */
 .cta-bar {
   position: fixed;
@@ -63,7 +87,7 @@ h1 {
 .cta {
   width: 100%;
   height: 56px;
-  background: #eb1700; /* DoorDash red */
+  background: #e84b7a;
   color: #fff;
   border: none;
   border-radius: 14px;
@@ -99,15 +123,39 @@ h1 {
 <body>
 
 <div class="wrapper">
-  <img src="https://i.ibb.co/jvGdfxFY/DASH-BIG.png" class="logo" alt="DoorDash">
+  <img src="https://i.ibb.co/TsNQnKx/Crumbl-Cookies-Logo-PNG-HD-Image-1.png" class="logo" alt="Crumbl">
 
   <h1>Five Simple Steps…</h1>
 
   <div class="step"><span>1.</span> Click “Get Started” below 👇</div>
   <div class="step"><span>2.</span> Answer a few quick questions 📝</div>
   <div class="step"><span>3.</span> Enter your email and details</div>
-  <div class="step"><span>4.</span> Complete 3–5 deals 💰</div>
-  <div class="step"><span>5.</span> Receive $720 towards Doordash 🍔</div>
+  <div class="step"><span>4.</span> Complete 3-5 deals 💰</div>
+  <div class="step"><span>5.</span> Receive a $100 Crumbl reward 🍪</div>
+
+  <div class="faq">
+    <h2>Quick Questions</h2>
+
+    <div class="faq-item">
+      <strong>Why do I need to complete the deals?</strong>
+      The deals help sponsor the promotion and unlock your reward eligibility.
+    </div>
+
+    <div class="faq-item">
+      <strong>How long does it take?</strong>
+      Most people finish in about 40 minutes.
+    </div>
+
+    <div class="faq-item">
+      <strong>Do I need to pay?</strong>
+      Some deals may require a small trial or signup, but many are free. Just complete 4–5 to qualify.
+    </div>
+
+    <div class="faq-item">
+      <strong>When do I get my reward?</strong>
+      After completing the required deals, your reward is processed and sent according to the instructions.
+    </div>
+  </div>
 
   <div class="cta-bar">
     <button class="cta" onclick="go()">Get Started</button>
@@ -118,7 +166,7 @@ h1 {
 <script>
 function go() {
   setTimeout(function () {
-    window.location.href = "https://gloffers.org/aff_c?offer_id=1382&aff_id=5400";
+    window.location.href = "https://trkio.org/aff_c?offer_id=1176&aff_id=5400";
   }, 600);
 }
 </script>
